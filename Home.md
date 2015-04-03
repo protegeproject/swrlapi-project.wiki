@@ -1,1 +1,1 @@
-Describes how to build the SWRLAPI and various SWRLAPI components.
+See the repository README.md file.
